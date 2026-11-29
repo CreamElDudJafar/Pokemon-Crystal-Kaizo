@@ -5887,31 +5887,15 @@ MoveInfoBox:
 	hlcoord 1, 10
 	ld de, .Accuracy
 	call PlaceString
-	ld a, [wMenuCursorY]
-	dec a
-	ld c, a
-	ld b, 0
-	ld hl, wBattleMonMoves
-	add hl, bc
-	ld a, [hl]
-	ld bc, MOVE_LENGTH
-	ld hl, (Moves + MOVE_ACC) - MOVE_LENGTH
-	call AddNTimes
-	ld a, BANK(Moves)
-	call GetFarByte
+	ld a, [wPlayerMoveStruct + MOVE_ACC]
 	ld [wBuffer1], a
 	callfar BattleMoveInfoConvertAccuracy
 	ld de, wBuffer1
 	lb bc, 1, 3
 	hlcoord 5, 10
 	call PrintNum
-	ld a, [wMenuCursorY]
-	dec a
-	ld c, a
-	ld b, 0
-	ld hl, wBattleMonMoves
-	add hl, bc
-	ld b, [hl]
+	ld a, [wPlayerMoveStruct + MOVE_ANIM]
+	ld b, a
 	hlcoord 1, 8
 	predef PrintMoveType
 
