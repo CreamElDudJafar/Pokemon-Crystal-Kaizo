@@ -308,6 +308,8 @@ ROMX $77
 ROMX $78
 	"Debug Room"
 	"Tileset Data 8"
+ROMX $79
+	"Pokegear Wild Viewer"
 ROMX $7b
 	"Battle Tower Text"
 ROMX $7c

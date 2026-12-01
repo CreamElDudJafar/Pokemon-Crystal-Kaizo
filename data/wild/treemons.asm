@@ -35,6 +35,7 @@ TreeMonSet_Canyon:
 	db  5, AIPOM,      10
 	db  5, AIPOM,      10
 	db -1
+.Rare:
 ; rare
 	db 50, SPEAROW,    10
 	db 15, HERACROSS,  10
@@ -53,6 +54,7 @@ TreeMonSet_Town:
 	db  5, AIPOM,      10
 	db  5, AIPOM,      10
 	db -1
+.Rare:
 ; rare
 	db 50, SPEAROW,    10
 	db 15, HERACROSS,  10
@@ -71,6 +73,7 @@ TreeMonSet_Route:
 	db  5, EXEGGCUTE,  10
 	db  5, EXEGGCUTE,  10
 	db -1
+.Rare:
 ; rare
 	db 50, HOOTHOOT,   10
 	db 15, PINECO,     10
@@ -89,6 +92,7 @@ TreeMonSet_Kanto:
 	db  5, EXEGGCUTE,  10
 	db  5, EXEGGCUTE,  10
 	db -1
+.Rare:
 ; rare
 	db 50, HOOTHOOT,   10
 	db 15, PINECO,     10
@@ -107,6 +111,7 @@ TreeMonSet_Lake:
 	db  5, EXEGGCUTE,  10
 	db  5, EXEGGCUTE,  10
 	db -1
+.Rare:
 ; rare
 	db 50, HOOTHOOT,   10
 	db 15, PINECO,     10
@@ -125,6 +130,7 @@ TreeMonSet_Forest:
 	db  5, BUTTERFREE, 10
 	db  5, BEEDRILL,   10
 	db -1
+.Rare:
 ; rare
 	db 50, HOOTHOOT,   10
 	db 15, CATERPIE,   10

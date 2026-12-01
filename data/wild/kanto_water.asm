@@ -2,6 +2,7 @@
 
 KantoWaterWildMons:
 
+GearWildWater_TOHJO_FALLS:
 	def_water_wildmons TOHJO_FALLS
 	db 42 ; encounter rate
 	db 40, HORSEA
@@ -9,6 +10,7 @@ KantoWaterWildMons:
 	db 40, STARYU
 	end_water_wildmons
 
+GearWildWater_VERMILION_PORT:
 	def_water_wildmons VERMILION_PORT
 	db 2 percent ; encounter rate
 	db 95, SHELLDER
@@ -16,6 +18,7 @@ KantoWaterWildMons:
 	db 95, LANTURN
 	end_water_wildmons
 
+GearWildWater_ROUTE_4:
 	def_water_wildmons ROUTE_4
 	db 4 percent ; encounter rate
 	db 95, AZUMARILL
@@ -23,6 +26,7 @@ KantoWaterWildMons:
 	db 95, GYARADOS
 	end_water_wildmons
 
+GearWildWater_ROUTE_6:
 	def_water_wildmons ROUTE_6
 	db 98 ; encounter rate
 	db 95, GOLDUCK
@@ -30,6 +34,7 @@ KantoWaterWildMons:
 	db 95, SLOWPOKE
 	end_water_wildmons
 
+GearWildWater_ROUTE_9:
 	def_water_wildmons ROUTE_9
 	db 4 percent ; encounter rate
 	db 95, QWILFISH
@@ -37,6 +42,7 @@ KantoWaterWildMons:
 	db 95, SEAKING
 	end_water_wildmons
 
+GearWildWater_ROUTE_10_NORTH:
 	def_water_wildmons ROUTE_10_NORTH
 	db 4 percent ; encounter rate
 	db 95, GOLDUCK
@@ -44,6 +50,7 @@ KantoWaterWildMons:
 	db 95, AZUMARILL
 	end_water_wildmons
 
+GearWildWater_ROUTE_12:
 	def_water_wildmons ROUTE_12
 	db 6 percent ; encounter rate
 	db 95, GOLDUCK
@@ -51,6 +58,7 @@ KantoWaterWildMons:
 	db 95, TENTACRUEL
 	end_water_wildmons
 
+GearWildWater_ROUTE_13:
 	def_water_wildmons ROUTE_13
 	db 6 percent ; encounter rate
 	db 95, OCTILLERY
@@ -58,6 +66,7 @@ KantoWaterWildMons:
 	db 95, TENTACRUEL
 	end_water_wildmons
 
+GearWildWater_ROUTE_19:
 	def_water_wildmons ROUTE_19
 	db 6 percent ; encounter rate
 	db 95, QWILFISH
@@ -65,6 +74,7 @@ KantoWaterWildMons:
 	db 95, TENTACRUEL
 	end_water_wildmons
 
+GearWildWater_ROUTE_20:
 	def_water_wildmons ROUTE_20
 	db 6 percent ; encounter rate
 	db 95, QWILFISH
@@ -72,6 +82,7 @@ KantoWaterWildMons:
 	db 95, TENTACRUEL
 	end_water_wildmons
 
+GearWildWater_ROUTE_21:
 	def_water_wildmons ROUTE_21
 	db 6 percent ; encounter rate
 	db 95, LANTURN
@@ -79,6 +90,7 @@ KantoWaterWildMons:
 	db 95, TENTACRUEL
 	end_water_wildmons
 
+GearWildWater_ROUTE_22:
 	def_water_wildmons ROUTE_22
 	db 2 percent ; encounter rate
 	db 95, PIKACHU
@@ -86,6 +98,7 @@ KantoWaterWildMons:
 	db 95, QWILFISH
 	end_water_wildmons
 
+GearWildWater_ROUTE_24:
 	def_water_wildmons ROUTE_24
 	db 98 ; encounter rate
 	db 95, QWILFISH
@@ -93,6 +106,7 @@ KantoWaterWildMons:
 	db 95, RAICHU
 	end_water_wildmons
 
+GearWildWater_ROUTE_25:
 	def_water_wildmons ROUTE_25
 	db 4 percent ; encounter rate
 	db 95, POLIWRATH
@@ -100,6 +114,7 @@ KantoWaterWildMons:
 	db 95, VAPOREON
 	end_water_wildmons
 
+GearWildWater_ROUTE_26:
 	def_water_wildmons ROUTE_26
 	db 6 percent ; encounter rate
 	db 96, QWILFISH
@@ -107,6 +122,7 @@ KantoWaterWildMons:
 	db 96, MANTINE
 	end_water_wildmons
 
+GearWildWater_ROUTE_27:
 	def_water_wildmons ROUTE_27
 	db 6 percent ; encounter rate
 	db 40, KINGLER
@@ -114,6 +130,7 @@ KantoWaterWildMons:
 	db 40, TENTACOOL
 	end_water_wildmons
 
+GearWildWater_ROUTE_28:
 	def_water_wildmons ROUTE_28
 	db 100 ; encounter rate
 	db 96, DRAGONITE
@@ -121,6 +138,7 @@ KantoWaterWildMons:
 	db 96, LAPRAS
 	end_water_wildmons
 
+GearWildWater_PALLET_TOWN:
 	def_water_wildmons PALLET_TOWN
 	db 6 percent ; encounter rate
 	db 95, STARYU
@@ -128,6 +146,7 @@ KantoWaterWildMons:
 	db 95, TENTACRUEL
 	end_water_wildmons
 
+GearWildWater_VIRIDIAN_CITY:
 	def_water_wildmons VIRIDIAN_CITY
 	db 100 ; encounter rate
 	db 95, BLASTOISE
@@ -135,6 +154,7 @@ KantoWaterWildMons:
 	db 95, DRAGONAIR
 	end_water_wildmons
 
+GearWildWater_CERULEAN_CITY:
 	def_water_wildmons CERULEAN_CITY
 	db 4 percent ; encounter rate
 	db 95, QWILFISH
@@ -142,6 +162,7 @@ KantoWaterWildMons:
 	db 95, SEADRA
 	end_water_wildmons
 
+GearWildWater_VERMILION_CITY:
 	def_water_wildmons VERMILION_CITY
 	db 6 percent ; encounter rate
 	db 95, QWILFISH
@@ -149,6 +170,7 @@ KantoWaterWildMons:
 	db 95, TENTACRUEL
 	end_water_wildmons
 
+GearWildWater_CELADON_CITY:
 	def_water_wildmons CELADON_CITY
 	db 2 percent ; encounter rate
 	db 95, MUK
@@ -156,6 +178,7 @@ KantoWaterWildMons:
 	db 95, GRIMER
 	end_water_wildmons
 
+GearWildWater_FUCHSIA_CITY:
 	def_water_wildmons FUCHSIA_CITY
 	db 100 ; encounter rate
 	db 95, MANTINE
@@ -163,6 +186,7 @@ KantoWaterWildMons:
 	db 95, KINGLER
 	end_water_wildmons
 
+GearWildWater_CINNABAR_ISLAND:
 	def_water_wildmons CINNABAR_ISLAND
 	db 100 ; encounter rate
 	db 95, OCTILLERY
@@ -171,12 +195,14 @@ KantoWaterWildMons:
 	end_water_wildmons
 
 
+GearWildWater_CERULEAN_CAVE_1F:
 	def_water_wildmons CERULEAN_CAVE_1F
 	db 100 ; encounter rate
 	db 100, LAPRAS
 	db 100, KINGDRA
 	db 100, DRAGONITE
 	end_water_wildmons
+GearWildWater_CERULEAN_CAVE_B1F:
 	def_water_wildmons CERULEAN_CAVE_B1F
 	db 100 ; encounter rate
 	db 100, KINGDRA
@@ -186,6 +212,7 @@ KantoWaterWildMons:
 
 
 
+GearWildWater_SAFARI_ZONE_KANTO_AREA_1:
 	def_water_wildmons SAFARI_ZONE_KANTO_AREA_1
 	db 100 ; encounter rate
 	db 100, POLITOED
@@ -194,6 +221,7 @@ KantoWaterWildMons:
 	end_water_wildmons
 
 
+GearWildWater_SAFARI_ZONE_KANTO_AREA_2:
 	def_water_wildmons SAFARI_ZONE_KANTO_AREA_2
 	db 100 ; encounter rate
 	db 100, SLOWKING
@@ -202,6 +230,7 @@ KantoWaterWildMons:
 	end_water_wildmons
 
 
+GearWildWater_SAFARI_ZONE_KANTO_AREA_3:
 	def_water_wildmons SAFARI_ZONE_KANTO_AREA_3
 	db 100 ; encounter rate
 	db 100, DRAGONAIR
@@ -210,6 +239,7 @@ KantoWaterWildMons:
 	end_water_wildmons
 
 
+GearWildWater_SAFARI_ZONE_KANTO_AREA_4:
 	def_water_wildmons SAFARI_ZONE_KANTO_AREA_4
 	db 100 ; encounter rate
 	db 100, LAPRAS

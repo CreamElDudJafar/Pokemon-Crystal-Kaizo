@@ -745,6 +745,12 @@ SECTION "VWF", ROMX
 INCLUDE "engine/gfx/vwf.asm"
 
 
+SECTION "Pokegear Wild Viewer", ROMX
+
+INCLUDE "engine/pokegear/wild_encounters.asm"
+INCLUDE "data/wild/pokegear_encounters.asm"
+
+
 SECTION "Stadium 2 Checksums", ROMX[$7DE0], BANK[$7F]
 
 ; The end of the ROM is taken up by checksums of the content, apparently used

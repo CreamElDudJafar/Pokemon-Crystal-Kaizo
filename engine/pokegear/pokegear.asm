@@ -728,6 +728,9 @@ PokegearMap_JohtoMap:
 	ld d, JOHTO_LANDMARK_LAST
 	ld e, JOHTO_LANDMARK
 PokegearMap_ContinueMap:
+	ldh a, [hJoyPressed]
+	and PAD_A
+	jp nz, PokegearMap_OpenWildViewer
 	ld hl, hJoyLast
 	ld a, [hl]
 	and PAD_B
@@ -782,6 +785,18 @@ PokegearMap_ContinueMap:
 .up
 	ld hl, wPokegearMapCursorLandmark
 	ld a, [hl]
+	cp LANDMARK_SAFARI_ZONE_KANTO
+	jr z, .up_from_safari
+	cp LANDMARK_FUCHSIA_CITY
+	jr nz, .normal_up
+	ld a, LANDMARK_SAFARI_ZONE_KANTO
+	ld [hl], a
+	jr .done_dpad
+.up_from_safari
+	ld a, LANDMARK_ROUTE_19
+	ld [hl], a
+	jr .done_dpad
+.normal_up
 	cp d
 	jr c, .wrap_around_up
 	ld a, e
@@ -794,6 +809,18 @@ PokegearMap_ContinueMap:
 .down
 	ld hl, wPokegearMapCursorLandmark
 	ld a, [hl]
+	cp LANDMARK_SAFARI_ZONE_KANTO
+	jr z, .down_from_safari
+	cp LANDMARK_ROUTE_19
+	jr nz, .normal_down
+	ld a, LANDMARK_SAFARI_ZONE_KANTO
+	ld [hl], a
+	jr .done_dpad
+.down_from_safari
+	ld a, LANDMARK_FUCHSIA_CITY
+	ld [hl], a
+	jr .done_dpad
+.normal_down
 	cp e
 	jr nz, .wrap_around_down
 	ld a, d
@@ -811,6 +838,29 @@ PokegearMap_ContinueMap:
 	ld a, [wPokegearMapCursorLandmark]
 	call PokegearMap_UpdateCursorPosition
 	ret
+
+PokegearMap_OpenWildViewer:
+	farcall GearWildViewer
+	ret nc
+	call DisableLCD
+	call Pokegear_LoadGFX
+	; Restore frame tiles $ba-$bf overwritten by the encounter viewer.
+	call LoadFontsExtra
+	ld a, LCDC_DEFAULT
+	ldh [rLCDC], a
+	; InitPokegearTilemap toggles the region after drawing.
+	ld a, [wPokegearMapRegion]
+	xor 1
+	ld [wPokegearMapRegion], a
+	call InitPokegearTilemap
+	ld b, SCGB_POKEGEAR_PALS
+	call GetSGBLayout
+	call SetDefaultBGPAndOBP
+	ldh a, [hCGB]
+	and a
+	ret z
+	ld a, %11100100
+	jp DmgToCgbObjPal0
 
 PokegearMap_InitPlayerIcon:
 	push af

@@ -2,6 +2,7 @@
 
 KantoGrassWildMons:
 
+GearWildGrass_DIGLETTS_CAVE:
 	def_grass_wildmons DIGLETTS_CAVE
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -30,6 +31,7 @@ KantoGrassWildMons:
 	db 100, DIGLETT
 	end_grass_wildmons
 
+GearWildGrass_MOUNT_MOON:
 	def_grass_wildmons MOUNT_MOON
 	db 79, 78, 79; encounter rates: morn/day/nite
 	; morn
@@ -58,6 +60,7 @@ KantoGrassWildMons:
 	db 100, CLEFAIRY
 	end_grass_wildmons
 
+GearWildGrass_ROCK_TUNNEL_1F:
 	def_grass_wildmons ROCK_TUNNEL_1F
 	db 59, 56, 59 ; encounter rates: morn/day/nite
 	; morn
@@ -86,6 +89,7 @@ KantoGrassWildMons:
 	db 100, WOBBUFFET
 	end_grass_wildmons
 
+GearWildGrass_ROCK_TUNNEL_B1F:
 	def_grass_wildmons ROCK_TUNNEL_B1F
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -114,6 +118,7 @@ KantoGrassWildMons:
 	db 100, WOBBUFFET
 	end_grass_wildmons
 
+GearWildGrass_VICTORY_ROAD:
 	def_grass_wildmons VICTORY_ROAD
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
@@ -142,6 +147,7 @@ KantoGrassWildMons:
 	db 100, GOLEM
 	end_grass_wildmons
 
+GearWildGrass_TOHJO_FALLS:
 	def_grass_wildmons TOHJO_FALLS
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
@@ -170,6 +176,7 @@ KantoGrassWildMons:
 	db 42, SNUBBULL
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_1:
 	def_grass_wildmons ROUTE_1
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
@@ -198,6 +205,7 @@ KantoGrassWildMons:
 	db 100, WIGGLYTUFF
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_2_NORTH:
 	def_grass_wildmons ROUTE_2_NORTH
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -226,6 +234,7 @@ KantoGrassWildMons:
 	db 100, SCIZOR
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_2_SOUTH:
 	def_grass_wildmons ROUTE_2_SOUTH
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -254,6 +263,7 @@ KantoGrassWildMons:
 	db 100, SCIZOR
 	end_grass_wildmons
 
+GearWildGrass_VIRIDIAN_FOREST:
 	def_grass_wildmons VIRIDIAN_FOREST
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -282,6 +292,7 @@ KantoGrassWildMons:
 	db 100, MURKROW
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_3:
 	def_grass_wildmons ROUTE_3
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
@@ -310,6 +321,7 @@ KantoGrassWildMons:
 	db 100, TANGELA
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_4:
 	def_grass_wildmons ROUTE_4
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
@@ -338,6 +350,7 @@ KantoGrassWildMons:
 	db 99,  HAUNTER
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_5:
 	def_grass_wildmons ROUTE_5
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
@@ -366,6 +379,7 @@ KantoGrassWildMons:
 	db 98,  ABRA
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_6:
 	def_grass_wildmons ROUTE_6
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
@@ -394,6 +408,7 @@ KantoGrassWildMons:
 	db 100, PERSIAN
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_7:
 	def_grass_wildmons ROUTE_7
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
@@ -422,6 +437,7 @@ KantoGrassWildMons:
 	db 98,  ABRA
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_8:
 	def_grass_wildmons ROUTE_8
 	db 62, 62, 25 ; encounter rates: morn/day/nite
 	; morn
@@ -450,6 +466,7 @@ KantoGrassWildMons:
 	db 98,  ABRA
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_9:
 	def_grass_wildmons ROUTE_9
 	db 88, 87, 87 ; encounter rates: morn/day/nite
 	; morn
@@ -478,6 +495,7 @@ KantoGrassWildMons:
 	db 100, PRIMEAPE
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_10_NORTH:
 	def_grass_wildmons ROUTE_10_NORTH
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -506,6 +524,7 @@ KantoGrassWildMons:
 	db 100, PORYGON2
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_11:
 	def_grass_wildmons ROUTE_11
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
@@ -534,6 +553,7 @@ KantoGrassWildMons:
 	db 100, HYPNO
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_13:
 	def_grass_wildmons ROUTE_13
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -562,6 +582,7 @@ KantoGrassWildMons:
 	db 100, TYPHLOSION
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_14:
 	def_grass_wildmons ROUTE_14
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -590,6 +611,7 @@ KantoGrassWildMons:
 	db 100, MEGANIUM
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_15:
 	def_grass_wildmons ROUTE_15
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
@@ -618,6 +640,7 @@ KantoGrassWildMons:
 	db 100, SLOWBRO
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_16:
 	def_grass_wildmons ROUTE_16
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -646,6 +669,7 @@ KantoGrassWildMons:
 	db 100, NIDOKING
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_17:
 	def_grass_wildmons ROUTE_17
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -674,6 +698,7 @@ KantoGrassWildMons:
 	db 100, MAGCARGO
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_18:
 	def_grass_wildmons ROUTE_18
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -702,6 +727,7 @@ KantoGrassWildMons:
 	db 99,  DODRIO
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_21:
 	def_grass_wildmons ROUTE_21
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
@@ -730,6 +756,7 @@ KantoGrassWildMons:
 	db 100, JYNX
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_22:
 	def_grass_wildmons ROUTE_22
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
@@ -758,6 +785,7 @@ KantoGrassWildMons:
 	db 100, MEGANIUM
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_24:
 	def_grass_wildmons ROUTE_24
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
@@ -786,6 +814,7 @@ KantoGrassWildMons:
 	db 100, KANGASKHAN
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_25:
 	def_grass_wildmons ROUTE_25
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
@@ -814,6 +843,7 @@ KantoGrassWildMons:
 	db 100, KANGASKHAN
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_26:
 	def_grass_wildmons ROUTE_26
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
@@ -842,6 +872,7 @@ KantoGrassWildMons:
 	db 100, HOUNDOOM
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_27:
 	def_grass_wildmons ROUTE_27
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
@@ -870,6 +901,7 @@ KantoGrassWildMons:
 	db 100, HOUNDOOM
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_28:
 	def_grass_wildmons ROUTE_28
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -899,6 +931,7 @@ KantoGrassWildMons:
 	end_grass_wildmons
 
 
+GearWildGrass_CERULEAN_CAVE_1F:
 	def_grass_wildmons CERULEAN_CAVE_1F
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -926,6 +959,7 @@ KantoGrassWildMons:
 	db 100, KINGDRA
 	db 100, TYRANITAR
 	end_grass_wildmons
+GearWildGrass_CERULEAN_CAVE_2F:
 	def_grass_wildmons CERULEAN_CAVE_2F
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -953,6 +987,7 @@ KantoGrassWildMons:
 	db 100, DRAGONITE
 	db 100, TYRANITAR
 	end_grass_wildmons
+GearWildGrass_CERULEAN_CAVE_B1F:
 	def_grass_wildmons CERULEAN_CAVE_B1F
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -983,6 +1018,7 @@ KantoGrassWildMons:
 
 
 
+GearWildGrass_SAFARI_ZONE_KANTO_AREA_1:
 	def_grass_wildmons SAFARI_ZONE_KANTO_AREA_1
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -1012,6 +1048,7 @@ KantoGrassWildMons:
 	end_grass_wildmons
 
 
+GearWildGrass_SAFARI_ZONE_KANTO_AREA_2:
 	def_grass_wildmons SAFARI_ZONE_KANTO_AREA_2
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -1041,6 +1078,7 @@ KantoGrassWildMons:
 	end_grass_wildmons
 
 
+GearWildGrass_SAFARI_ZONE_KANTO_AREA_3:
 	def_grass_wildmons SAFARI_ZONE_KANTO_AREA_3
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -1069,6 +1107,7 @@ KantoGrassWildMons:
 	db 100, PUPITAR
 	end_grass_wildmons
 
+GearWildGrass_SAFARI_ZONE_KANTO_AREA_4:
 	def_grass_wildmons SAFARI_ZONE_KANTO_AREA_4
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn

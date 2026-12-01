@@ -2,6 +2,7 @@
 
 JohtoGrassWildMons:
 
+GearWildGrass_SPROUT_TOWER_2F:
 	def_grass_wildmons SPROUT_TOWER_2F
 	db 2 percent, 2 percent, 2 percent ; encounter rates: morn/day/nite
 	; morn
@@ -30,6 +31,7 @@ JohtoGrassWildMons:
 	db 8, ZUBAT
 	end_grass_wildmons
 
+GearWildGrass_SPROUT_TOWER_3F:
 	def_grass_wildmons SPROUT_TOWER_3F
 	db 2 percent, 2 percent, 2 percent ; encounter rates: morn/day/nite
 	; morn
@@ -58,6 +60,7 @@ JohtoGrassWildMons:
 	db 8, GASTLY
 	end_grass_wildmons
 
+GearWildGrass_TIN_TOWER_2F:
 	def_grass_wildmons TIN_TOWER_2F
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -86,6 +89,7 @@ JohtoGrassWildMons:
 	db 100, XATU
 	end_grass_wildmons
 
+GearWildGrass_TIN_TOWER_3F:
 	def_grass_wildmons TIN_TOWER_3F
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -114,6 +118,7 @@ JohtoGrassWildMons:
 	db 100, XATU
 	end_grass_wildmons
 
+GearWildGrass_TIN_TOWER_4F:
 	def_grass_wildmons TIN_TOWER_4F
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -142,6 +147,7 @@ JohtoGrassWildMons:
 	db 100, ARIADOS
 	end_grass_wildmons
 
+GearWildGrass_TIN_TOWER_5F:
 	def_grass_wildmons TIN_TOWER_5F
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -170,6 +176,7 @@ JohtoGrassWildMons:
 	db 100, MURKROW
 	end_grass_wildmons
 
+GearWildGrass_TIN_TOWER_6F:
 	def_grass_wildmons TIN_TOWER_6F
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -198,6 +205,7 @@ JohtoGrassWildMons:
 	db 100, HOUNDOOM
 	end_grass_wildmons
 
+GearWildGrass_TIN_TOWER_7F:
 	def_grass_wildmons TIN_TOWER_7F
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -226,6 +234,7 @@ JohtoGrassWildMons:
 	db 100, HOUNDOOM
 	end_grass_wildmons
 
+GearWildGrass_TIN_TOWER_8F:
 	def_grass_wildmons TIN_TOWER_8F
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -254,6 +263,7 @@ JohtoGrassWildMons:
 	db 100, MISDREAVUS
 	end_grass_wildmons
 
+GearWildGrass_TIN_TOWER_9F:
 	def_grass_wildmons TIN_TOWER_9F
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -282,6 +292,7 @@ JohtoGrassWildMons:
 	db 100, FORRETRESS
 	end_grass_wildmons
 
+GearWildGrass_BURNED_TOWER_1F:
 	def_grass_wildmons BURNED_TOWER_1F
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -310,6 +321,7 @@ JohtoGrassWildMons:
 	db 38, WEEZING
 	end_grass_wildmons
 
+GearWildGrass_BURNED_TOWER_B1F:
 	def_grass_wildmons BURNED_TOWER_B1F
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -338,6 +350,7 @@ JohtoGrassWildMons:
 	db 40, HAUNTER
 	end_grass_wildmons
 
+GearWildGrass_NATIONAL_PARK:
 	def_grass_wildmons NATIONAL_PARK
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -366,6 +379,7 @@ JohtoGrassWildMons:
 	db 31, NOCTOWL
 	end_grass_wildmons
 
+GearWildGrass_RUINS_OF_ALPH_OUTSIDE:
 	def_grass_wildmons RUINS_OF_ALPH_OUTSIDE
 	db 3, 10, 10 ; encounter rates: morn/day/nite
 	; morn
@@ -394,6 +408,7 @@ JohtoGrassWildMons:
 	db 8, OMANYTE
 	end_grass_wildmons
 
+GearWildGrass_RUINS_OF_ALPH_INNER_CHAMBER:
 	def_grass_wildmons RUINS_OF_ALPH_INNER_CHAMBER
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
@@ -422,6 +437,7 @@ JohtoGrassWildMons:
 	db 5, UNOWN
 	end_grass_wildmons
 
+GearWildGrass_UNION_CAVE_1F:
 	def_grass_wildmons UNION_CAVE_1F
 	db 51, 51, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -450,6 +466,7 @@ JohtoGrassWildMons:
 	db 16, GRIMER
 	end_grass_wildmons
 
+GearWildGrass_UNION_CAVE_B1F:
 	def_grass_wildmons UNION_CAVE_B1F
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -478,6 +495,7 @@ JohtoGrassWildMons:
 	db 16, KOFFING
 	end_grass_wildmons
 
+GearWildGrass_UNION_CAVE_B2F:
 	def_grass_wildmons UNION_CAVE_B2F
 	db 4 percent, 4 percent, 4 percent ; encounter rates: morn/day/nite
 	; morn
@@ -506,6 +524,7 @@ JohtoGrassWildMons:
 	db 100, WOBBUFFET
 	end_grass_wildmons
 
+GearWildGrass_SLOWPOKE_WELL_B1F:
 	def_grass_wildmons SLOWPOKE_WELL_B1F
 	db 2 percent, 2 percent, 2 percent ; encounter rates: morn/day/nite
 	; morn
@@ -534,6 +553,7 @@ JohtoGrassWildMons:
 	db 20, LARVITAR
 	end_grass_wildmons
 
+GearWildGrass_SLOWPOKE_WELL_B2F:
 	def_grass_wildmons SLOWPOKE_WELL_B2F
 	db 2 percent, 2 percent, 2 percent ; encounter rates: morn/day/nite
 	; morn
@@ -562,6 +582,7 @@ JohtoGrassWildMons:
 	db 55, SLOWBRO
 	end_grass_wildmons
 
+GearWildGrass_ILEX_FOREST:
 	def_grass_wildmons ILEX_FOREST
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -590,6 +611,7 @@ JohtoGrassWildMons:
 	db 20, EKANS
 	end_grass_wildmons
 
+GearWildGrass_MOUNT_MORTAR_1F_OUTSIDE:
 	def_grass_wildmons MOUNT_MORTAR_1F_OUTSIDE
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -618,6 +640,7 @@ JohtoGrassWildMons:
 	db 44, MACHOKE
 	end_grass_wildmons
 
+GearWildGrass_MOUNT_MORTAR_1F_INSIDE:
 	def_grass_wildmons MOUNT_MORTAR_1F_INSIDE
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -646,6 +669,7 @@ JohtoGrassWildMons:
 	db 52, RAICHU
 	end_grass_wildmons
 
+GearWildGrass_MOUNT_MORTAR_2F_INSIDE:
 	def_grass_wildmons MOUNT_MORTAR_2F_INSIDE
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -674,6 +698,7 @@ JohtoGrassWildMons:
 	db 57, MUK
 	end_grass_wildmons
 
+GearWildGrass_MOUNT_MORTAR_B1F:
 	def_grass_wildmons MOUNT_MORTAR_B1F
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -702,6 +727,7 @@ JohtoGrassWildMons:
 	db 53, WIGGLYTUFF
 	end_grass_wildmons
 
+GearWildGrass_ICE_PATH_1F:
 	def_grass_wildmons ICE_PATH_1F
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -730,6 +756,7 @@ JohtoGrassWildMons:
 	db 83, DEWGONG
 	end_grass_wildmons
 
+GearWildGrass_ICE_PATH_B1F:
 	def_grass_wildmons ICE_PATH_B1F
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -758,6 +785,7 @@ JohtoGrassWildMons:
 	db 82, URSARING
 	end_grass_wildmons
 
+GearWildGrass_ICE_PATH_B2F_MAHOGANY_SIDE:
 	def_grass_wildmons ICE_PATH_B2F_MAHOGANY_SIDE
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -786,6 +814,7 @@ JohtoGrassWildMons:
 	db 82, SLOWPOKE
 	end_grass_wildmons
 
+GearWildGrass_ICE_PATH_B2F_BLACKTHORN_SIDE:
 	def_grass_wildmons ICE_PATH_B2F_BLACKTHORN_SIDE
 	db 2 percent, 2 percent, 2 percent ; encounter rates: morn/day/nite
 	; morn
@@ -814,6 +843,7 @@ JohtoGrassWildMons:
 	db 83, SMEARGLE
 	end_grass_wildmons
 
+GearWildGrass_ICE_PATH_B3F:
 	def_grass_wildmons ICE_PATH_B3F
 	db 46, 46, 46 ; encounter rates: morn/day/nite
 	; morn
@@ -842,6 +872,7 @@ JohtoGrassWildMons:
 	db 83, WOBBUFFET
 	end_grass_wildmons
 
+GearWildGrass_WHIRL_ISLAND_NW:
 	def_grass_wildmons WHIRL_ISLAND_NW
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -870,6 +901,7 @@ JohtoGrassWildMons:
 	db 75, KABUTOPS
 	end_grass_wildmons
 
+GearWildGrass_WHIRL_ISLAND_NE:
 	def_grass_wildmons WHIRL_ISLAND_NE
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -898,6 +930,7 @@ JohtoGrassWildMons:
 	db 75, STARYU
 	end_grass_wildmons
 
+GearWildGrass_WHIRL_ISLAND_SW:
 	def_grass_wildmons WHIRL_ISLAND_SW
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -926,6 +959,7 @@ JohtoGrassWildMons:
 	db 75, RHYDON
 	end_grass_wildmons
 
+GearWildGrass_WHIRL_ISLAND_CAVE:
 	def_grass_wildmons WHIRL_ISLAND_CAVE
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -954,6 +988,7 @@ JohtoGrassWildMons:
 	db 100, CLOYSTER
 	end_grass_wildmons
 
+GearWildGrass_WHIRL_ISLAND_SE:
 	def_grass_wildmons WHIRL_ISLAND_SE
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -982,6 +1017,7 @@ JohtoGrassWildMons:
 	db 75, STARYU
 	end_grass_wildmons
 
+GearWildGrass_WHIRL_ISLAND_B1F:
 	def_grass_wildmons WHIRL_ISLAND_B1F
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -1010,6 +1046,7 @@ JohtoGrassWildMons:
 	db 100, DEWGONG
 	end_grass_wildmons
 
+GearWildGrass_WHIRL_ISLAND_B2F:
 	def_grass_wildmons WHIRL_ISLAND_B2F
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -1038,6 +1075,7 @@ JohtoGrassWildMons:
 	db 100, KABUTOPS
 	end_grass_wildmons
 
+GearWildGrass_WHIRL_ISLAND_LUGIA_CHAMBER:
 	def_grass_wildmons WHIRL_ISLAND_LUGIA_CHAMBER
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -1066,6 +1104,7 @@ JohtoGrassWildMons:
 	db 100, CROBAT
 	end_grass_wildmons
 
+GearWildGrass_SILVER_CAVE_ROOM_1:
 	def_grass_wildmons SILVER_CAVE_ROOM_1
 	db 85, 87, 83 ; encounter rates: morn/day/nite
 	; morn
@@ -1094,6 +1133,7 @@ JohtoGrassWildMons:
 	db 100, MACHAMP
 	end_grass_wildmons
 
+GearWildGrass_SILVER_CAVE_ROOM_2:
 	def_grass_wildmons SILVER_CAVE_ROOM_2
 	db 83, 83, 86 ; encounter rates: morn/day/nite
 	; morn
@@ -1122,6 +1162,7 @@ JohtoGrassWildMons:
 	db 100, TYRANITAR
 	end_grass_wildmons
 
+GearWildGrass_SILVER_CAVE_ROOM_3:
 	def_grass_wildmons SILVER_CAVE_ROOM_3
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -1150,6 +1191,7 @@ JohtoGrassWildMons:
 	db 100, SNORLAX
 	end_grass_wildmons
 
+GearWildGrass_SILVER_CAVE_ITEM_ROOMS:
 	def_grass_wildmons SILVER_CAVE_ITEM_ROOMS
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -1178,6 +1220,7 @@ JohtoGrassWildMons:
 	db 100, TYRANITAR
 	end_grass_wildmons
 
+GearWildGrass_DARK_CAVE_VIOLET_ENTRANCE:
 	def_grass_wildmons DARK_CAVE_VIOLET_ENTRANCE
 	db 3, 3, 3 ; encounter rates: morn/day/nite
 	; morn
@@ -1206,6 +1249,7 @@ JohtoGrassWildMons:
 	db 7, RHYHORN
 	end_grass_wildmons
 
+GearWildGrass_DARK_CAVE_BLACKTHORN_ENTRANCE:
 	def_grass_wildmons DARK_CAVE_BLACKTHORN_ENTRANCE
 	db 54, 54, 54 ; encounter rates: morn/day/nite
 	; morn
@@ -1234,6 +1278,7 @@ JohtoGrassWildMons:
 	db 95, RHYDON
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_29:
 	def_grass_wildmons ROUTE_29
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
@@ -1262,6 +1307,7 @@ JohtoGrassWildMons:
 	db 3, METAPOD
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_30:
 	def_grass_wildmons ROUTE_30
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
@@ -1290,6 +1336,7 @@ JohtoGrassWildMons:
 	db 5, MEOWTH
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_31:
 	def_grass_wildmons ROUTE_31
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
@@ -1318,6 +1365,7 @@ JohtoGrassWildMons:
 	db 7, HOUNDOUR
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_32:
 	def_grass_wildmons ROUTE_32
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
@@ -1346,6 +1394,7 @@ JohtoGrassWildMons:
 	db 12, HOUNDOUR
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_33:
 	def_grass_wildmons ROUTE_33
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
@@ -1374,6 +1423,7 @@ JohtoGrassWildMons:
 	db 19, HOUNDOUR
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_34:
 	def_grass_wildmons ROUTE_34
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
@@ -1402,6 +1452,7 @@ JohtoGrassWildMons:
 	db 24, DITTO
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_35:
 	def_grass_wildmons ROUTE_35
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
@@ -1430,6 +1481,7 @@ JohtoGrassWildMons:
 	db 28, YANMA
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_36:
 	def_grass_wildmons ROUTE_36
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
@@ -1458,6 +1510,7 @@ JohtoGrassWildMons:
 	db 8, NIDORAN_M
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_37:
 	def_grass_wildmons ROUTE_37
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
@@ -1486,6 +1539,7 @@ JohtoGrassWildMons:
 	db 36, NOCTOWL
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_38:
 	def_grass_wildmons ROUTE_38
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -1514,6 +1568,7 @@ JohtoGrassWildMons:
 	db 43, SUDOWOODO
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_39:
 	def_grass_wildmons ROUTE_39
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -1542,6 +1597,7 @@ JohtoGrassWildMons:
 	db 45, MEOWTH
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_42:
 	def_grass_wildmons ROUTE_42
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -1570,6 +1626,7 @@ JohtoGrassWildMons:
 	db 57, IVYSAUR
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_43:
 	def_grass_wildmons ROUTE_43
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -1598,6 +1655,7 @@ JohtoGrassWildMons:
 	db 57, HOUNDOUR
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_44:
 	def_grass_wildmons ROUTE_44
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -1626,6 +1684,7 @@ JohtoGrassWildMons:
 	db 70, MAGMAR
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_45:
 	def_grass_wildmons ROUTE_45
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
@@ -1654,6 +1713,7 @@ JohtoGrassWildMons:
 	db 92, GLIGAR
 	end_grass_wildmons
 
+GearWildGrass_ROUTE_46:
 	def_grass_wildmons ROUTE_46
 	db 3, 3, 3 ; encounter rates: morn/day/nite
 	; morn
@@ -1682,6 +1742,7 @@ JohtoGrassWildMons:
 	db 5, EEVEE
 	end_grass_wildmons
 
+GearWildGrass_SILVER_CAVE_OUTSIDE:
 	def_grass_wildmons SILVER_CAVE_OUTSIDE
 	db 100, 100, 100 ; encounter rates: morn/day/nite
 	; morn
