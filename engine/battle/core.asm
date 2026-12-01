@@ -5894,6 +5894,7 @@ MoveInfoBox:
 	lb bc, 1, 3
 	hlcoord 5, 10
 	call PrintNum
+	ld [hl], CHARVAL("<BATTLE_%>")
 	ld a, [wPlayerMoveStruct + MOVE_ANIM]
 	ld b, a
 	hlcoord 1, 8
