@@ -41,9 +41,9 @@ SafariZoneForcedExitScript::
 	; Keep ENGINE_SAFARI_ZONE set through the warp so the entrance
 	; callback keeps the temporary exit officer (object 4) visible.
 	setmapscene SAFARI_ZONE_KANTO_ENTRANCE, SCENE_SAFARI_ZONE_KANTO_ENTRANCE_LEAVE_SAFARI_EARLY
-	special FadeOutToWhite
 	playsound SFX_ENTER_DOOR
 	waitsfx
+	special FadeOutToWhite
 	warpfacing DOWN, SAFARI_ZONE_KANTO_ENTRANCE, 3, 0
 
 	turnobject 4, RIGHT

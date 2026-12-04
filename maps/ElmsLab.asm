@@ -504,21 +504,14 @@ AideScript_GiveYouBalls:
 	opentext
 	writetext AideText_GiveYouBalls
 	promptbutton
-	getitemname STRING_BUFFER_4, MASTER_BALL
-	giveitem MASTER_BALL, 99
-	iffalse .NoRoom
+	getitemname STRING_BUFFER_4, POKE_BALL
 	scall AideScript_ReceiveTheBalls
+	giveitem POKE_BALL, 5
 	writetext AideText_ExplainBalls
 	promptbutton
 	itemnotify
 	closetext
 	setscene SCENE_ELMSLAB_NOOP
-	end
-
-.NoRoom:
-	writetext AideText_NoRoomForMasterBalls
-	waitbutton
-	closetext
 	end
 
 AideScript_ReceiveTheBalls:
@@ -1278,21 +1271,13 @@ AideText_GiveYouBalls:
 	done
 
 AideText_ExplainBalls:
-	text "MASTER BALLS catch"
-	line "any wild #MON"
-	cont "without fail."
+	text "To add to your"
+	line "#DEX, you have"
+	cont "to catch #MON."
 
-	para "Use them to fill"
-	line "your #DEX!"
-	done
-
-AideText_NoRoomForMasterBalls:
-	text "You don't have"
-	line "room for all 99"
-	cont "MASTER BALLS."
-
-	para "Make some room and"
-	line "come back."
+	para "Throw # BALLS"
+	line "at wild #MON"
+	cont "to get them."
 	done
 
 ElmsLabOfficerText1:

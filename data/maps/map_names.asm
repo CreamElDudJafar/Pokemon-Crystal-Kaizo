@@ -1292,9 +1292,9 @@ Viridian_Map_Name13: ; map_const ROUTE_2_NORTH ; 13
 Viridian_Map_Name14: ; map_const VIRIDIAN_FOREST ; 14
 	db "VIRIDIAN FOREST@"
 Viridian_Map_Name15: ; map_const VIRIDIAN_FOREST_GATE_N ; 15
-	db "VIRIDIAN FOREST GATE N@"
+	db "VIR. FOREST GATE N@"
 Viridian_Map_Name16: ; map_const VIRIDIAN_FOREST_GATE_S ; 16
-	db "VIRIDIAN FOREST GATE S@"
+	db "VIR. FOREST GATE S@"
 Viridian_Map_Name17: ; map_const VICTORY_ROAD_GATE ; 17
 	db "VICTORY ROAD GATE@"
 
@@ -1393,7 +1393,7 @@ SafariZone_Map_Names:
 	dw SafariZone_Map_Name10
 	assert_table_length NUM_SAFARI_ZONE_MAPS
 
-SafariZone_Map_Name1:  db "SAFARI ZONE ENTRANCE@"
+SafariZone_Map_Name1:  db "SAFARI ENTRANCE@"
 SafariZone_Map_Name2:  db "SAFARI ZONE AREA 1@"
 SafariZone_Map_Name3:  db "SAFARI ZONE AREA 2@"
 SafariZone_Map_Name4:  db "SAFARI ZONE AREA 3@"
@@ -1402,4 +1402,4 @@ SafariZone_Map_Name6:  db "SAFARI REST HOUSE@"
 SafariZone_Map_Name7:  db "SAFARI REST HOUSE@"
 SafariZone_Map_Name8:  db "SAFARI REST HOUSE@"
 SafariZone_Map_Name9:  db "SAFARI REST HOUSE@"
-SafariZone_Map_Name10: db "SAFARI SECRET HOUSE@"
+SafariZone_Map_Name10: db "SAFARI SECRET HSE@"

@@ -1581,15 +1581,12 @@ wCreditsLYOverride:: db
 NEXTU
 ; pokedex
 wPrevDexEntryJumptableIndex:: db
+wPrevDexEntryBackup:: db
 if DEF(_CRYSTAL11)
-wPrevDexEntryBackup:: db
-else
-; BUG: Crystal 1.0 reused the same byte in WRAM for
-; wPokedexStatus and wPrevDexEntryBackup.
-wPokedexStatus::
-wPrevDexEntryBackup:: db
-endc
 wUnusedPokedexByte:: db
+else
+wPokedexStatus:: db
+endc
 
 NEXTU
 ; pokegear

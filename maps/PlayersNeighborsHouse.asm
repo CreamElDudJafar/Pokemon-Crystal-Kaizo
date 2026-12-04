@@ -1,6 +1,7 @@
 	object_const_def
 	const PLAYERSNEIGHBORSHOUSE_COOLTRAINER_F
 	const PLAYERSNEIGHBORSHOUSE_POKEFAN_F
+	const PLAYERSNEIGHBORSHOUSE_MASTER_BALL
 
 PlayersNeighborsHouse_MapScripts:
 	def_scene_scripts
@@ -43,6 +44,9 @@ PlayersNeighborsHouseRadioScript:
 	pause 45
 	closetext
 	end
+
+PlayersNeighborsHouseMasterBall:
+	itemball MASTER_BALL, 99
 
 PlayersNeighborsDaughterText:
 	text "PIKACHU is an"
@@ -113,3 +117,4 @@ PlayersNeighborsHouse_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, PlayersNeighborsDaughterScript, -1
 	object_event  5,  3, SPRITE_POKEFAN_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, PlayersNeighborScript, EVENT_PLAYERS_NEIGHBORS_HOUSE_NEIGHBOR
+	object_event  4,  3, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PlayersNeighborsHouseMasterBall, EVENT_GOT_99_MASTER_BALLS
