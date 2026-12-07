@@ -444,7 +444,9 @@ BuyMenuLoop:
 	ld [wMenuScrollPositionBackup], a
 	ld a, [wMenuCursorY]
 	ld [wMenuCursorPositionBackup], a
+	farcall ClearItemInBagQuantitysBox
 	call SpeechTextbox
+	call WaitBGMap
 	ld a, [wMenuJoypad]
 	cp PAD_B
 	jr z, .set_carry
@@ -624,6 +626,10 @@ MenuHeader_Buy:
 
 MartPlaceInBagQuantity:
 	farcall UpdateItemDescription
+	ld a, [wMenuSelection]
+	cp -1
+	jr z, .ClearItemInBagQuantitysBox
+	ld [wCurItem], a
 	farcall CheckItemPocket
 	ld a, [wItemAttributeValue]
 	cp ITEM
