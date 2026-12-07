@@ -311,7 +311,6 @@ rept 4
 endr
 ; if c != 1: skip entry
 	dec c
-	and c
 	jr z, .done
 ; skip entry
 .loop2

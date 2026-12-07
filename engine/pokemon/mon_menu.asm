@@ -1476,9 +1476,8 @@ PlaceMoveData:
 	ldh [hBGMapMode], a
 	ret
 
-; This converts values out of 256 into a value
-; out of 100. It achieves this by multiplying
-; the value by 100 and dividing it by 256.
+; Convert a value from 0-255 to a percentage
+; from 0-100, rounded to the nearest integer.
 BattleMoveInfoConvertAccuracy:
 	ld a, [wBuffer1]
 	call ConvertPercentages
@@ -1513,7 +1512,7 @@ ConvertPercentages:
 	add a, l
 	ld l, a
 	adc h
-	sbc l
+	sub l
 	ld h, a
 
 	; Multiply the value of the "hl" register by
@@ -1521,14 +1520,15 @@ ConvertPercentages:
 	add hl, hl
 	add hl, hl
 
-	; Set the "l" register to 0.5, otherwise the rounded
-	; value may be lower than expected. Round the
-	; high byte to nearest and drop the low byte.
-	ld l, 0.5
-	sla l
-	sbc a
-	and 1
+	; Divide by 255 and round to the nearest integer.
+	ld a, l
+	add a, $80
+	jr nc, .no_carry
+	inc h
+.no_carry
 	add a, h
+	ld a, h
+	adc 0
 	ret
 
 ; UI elements
