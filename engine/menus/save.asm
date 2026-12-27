@@ -451,8 +451,11 @@ SaveOptions:
 	jp CloseSRAM
 
 SavePlayerData:
+	assert BANK(sPlayerData) == BANK(sCrystalData)
 	ld a, BANK(sPlayerData)
 	call OpenSRAM
+	ld a, [wPlayerGender]
+	ld [sCrystalData + (wPlayerGender - wCrystalData)], a
 	ld hl, wPlayerData
 	ld de, sPlayerData
 	ld bc, wPlayerDataEnd - wPlayerData
@@ -587,6 +590,7 @@ TryLoadSaveFile:
 	farcall RestoreGSBallFlag
 	farcall RestoreMysteryGift
 	call LoadStorageSystem
+	call _LoadData
 	call SaveGameData
 	and a
 	ret
