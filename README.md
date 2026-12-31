@@ -34,7 +34,10 @@ CREDITS: Remaking Crystal Kaizo in disassembly could not have been done without 
 - Gold Finger/HxD hex editors for reading the Crystal Kaizo Hex code
 - CRzShadows for game name in Hall of Fame
 - Seasick for Kris Sprite, and Tom Wang for Chris Sprite
-- Pret for disassembly of Pokemon Crystak
+- Pret for disassembly of Pokemon Crystal
+- Naryu62 for their Pokedex Upgrade
+- Rangi42/Sylvie for PolishedCrystal Bug fixes
+- Rangi42/FredrIQ/Rajah239/Vulcandth for NewBox upgrade and other bug fixes/cleanup
 - DigitalZeroDomain for G2Map
 - Guzeinbuick for Gen 2 Toolbox tools and all creators of tools: https://www.pokecommunity.com/threads/gen-ii-toolbox-hacking-gsc-without-dissassemblies-in-2023.491799/
 
